@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0159f4eea794e00aab1cd482c1a59c6, type: 3}
+  m_Name: Pistol
+  m_EditorClassIdentifier: 
+  weaponId: Pistol
+  weaponObjectPrefab:
+    assetReference:
+      m_AssetGUID: 5f5edb97b2388714ca78daa416284087
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  weaponSwayAmountMultiplier: 0.6
+  weaponSwayMax: {x: 0.25, y: 0.2}
+  weaponCameraRecoilAmount: {x: 7, y: 0, z: 0}
+  weaponRecoilCameraSpeed: 6
+  weaponRecoilCameraReturnSpeed: 26
+  weaponRecoilRotation: {x: 15, y: 0, z: 0}
+  weaponRecoilRotationSpeed: 6
+  weaponRecoilRotationReturnSpeed: 20
+  weaponDamage: 15
+  weaponDamageDropOff:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 8
+      value: 1
+      inSlope: 0
+      outSlope: -0.01403509
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.5
+      outWeight: 0.322204
+    - serializedVersion: 3
+      time: 65
+      value: 0.2
+      inSlope: -0.01403509
+      outSlope: -0.01377508
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.3634869
+      outWeight: 0.5
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  weaponFireRate: 6
+  bulletsPerShot: 1
+  maxBullets: 16
+  spreadFactor: 0.02
+  weaponFireMode: 0
+  weaponReloadTime: 2000
+  weaponReloadMode: 0
+  weaponTracer:
+    assetReference:
+      m_AssetGUID: aeeb5910131c55e4cb505d9f7ebab423
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  weaponBulletHole:
+    assetReference:
+      m_AssetGUID: 8741f47e93961d34f81bf7f96e1277ac
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
